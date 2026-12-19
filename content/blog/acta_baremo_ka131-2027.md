@@ -9,7 +9,7 @@ tags = [
 categories = [
     "noticias","convocatorias","importante"
 ]
-images  = ["/img/2027/ka131acta_baremacion_alumnos_ka131.jpeg"]
+images  = ["/img/2027/ka131acta_baremacion_alumnos_ka131.png"]
 +++
 
 En el día de hoy 19 de diciembre de 2026 se hace público el baremo definitivo de los alumnos solicitantes de estancias en el proyecto KA131 en el curso 2026-2027. Hay cuatro plazas disponibles y se han presentado cinco alumnos, así que los cuatro primeros en el baremo son los seleccionados para realizar las estancias este curso.

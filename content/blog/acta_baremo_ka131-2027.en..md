@@ -9,7 +9,7 @@ tags = [
 categories = [
     "noticias","convocatorias","importante"
 ]
-images  = ["/img/2027/ka131acta_baremacion_alumnos_ka131.jpeg"]
+images  = ["/img/2027/ka131acta_baremacion_alumnos_ka131.png"]
 +++
 
 On 19 December 2026, the final assessment for students applying for placements in the KA131 project for the 2026-2027 academic year is published. Four places are available, and five students have applied, so the four students ranked highest are selected to undertake their placements this academic year.
