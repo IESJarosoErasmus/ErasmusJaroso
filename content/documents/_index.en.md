@@ -16,7 +16,7 @@ images = ["img/2020/01/documentos.png"]
 - [How to do a job interview](https://www.todofp.es/orientacion-profesional/busca-empleo-titulo-fp/entrevista-trabajo/presentacion.html)
 ---
 
-### KA102 
+### KA121 
 - Authorization LGPD (< 18)
 - Authorization LGPD (> 18)
 - Application form
@@ -26,7 +26,7 @@ images = ["img/2020/01/documentos.png"]
 - Pre-mobility documents
 ---
 
-### KA103
+### KA131
 - Authorization LGPD (< 18)
 - Authorization LGPD (> 18)
 - Application form
