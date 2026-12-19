@@ -17,4 +17,4 @@ On 19 December 2026, the final assessment for students applying for placements i
 For any questions or clarifications, please contact the assessment committee. Congratulations to those selected—we are ready to get started.
 
 
-**Student scoring/evaluation criteriaKA131 2026-2027** [Student scoring/evaluation criteria KA131](/docs/resultados_baremacion_alumnado_Erasmus_KA131_2026-27_signed.pdf)  
+**Student scoring/evaluation criteriaKA131 2026-2027** [View document](/docs/resultados_baremacion_alumnado_Erasmus_KA131_2026-27_signed.pdf)  

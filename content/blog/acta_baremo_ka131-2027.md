@@ -17,4 +17,4 @@ En el día de hoy 19 de diciembre de 2026 se hace público el baremo definitivo 
 Para cualquier duda o aclaración consultar con la comisión de baremación. Enhorabuena a los seleccionados, nos ponemos en marcha.
 
 
-**Acta Baremación KA131 2026-2027** [Baremación alumnos KA131](/docs/resultados_baremacion_alumnado_Erasmus_KA131_2026-27_signed.pdf)  
+**Acta Baremación KA131 2026-2027** [Ver documento](/docs/resultados_baremacion_alumnado_Erasmus_KA131_2026-27_signed.pdf)  
