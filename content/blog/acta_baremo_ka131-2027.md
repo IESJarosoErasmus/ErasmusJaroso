@@ -2,7 +2,7 @@
 author = "Coordinación Erasmus"
 title = "Baremo definitivo alumnos participantes en la convocatoria Erasmus KA131 para el curso 2026-2027"
 date = "2026-12-19"
-description = "Publicación del baremo definitivo de los alumnos participantes en la convocatoria de 4 estancias para prácticas en el proyecto Erasmus KA131 en el curso KA131"
+description = "Publicación del baremo definitivo de los alumnos participantes en la convocatoria de 4 estancias para prácticas en el proyecto Erasmus KA131 en el curso 2026-2027"
 tags = [
     "ka131","erasmus+"
 ]
