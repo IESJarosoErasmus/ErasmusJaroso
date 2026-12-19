@@ -111,8 +111,9 @@ El criterio de baremación a la hora de realizar la selección del alumnado part
 
 | Criterio | Porcentaje |
 | --- | :---: |
-| Nota media del primer curso | 40% |
+| Nota media del primer curso | 30% |
 | Entrevista personal | 20% |
+| No participación previa en Erasmus | 10% |
 | Certificado oficial de idiomas B1 (inglés) | 5% |
 | Certificado oficial de idiomas B2 (inglés) | 5% |
 | Certificado oficial de idiomas C1 (inglés) | 10% |
