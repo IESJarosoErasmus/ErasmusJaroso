@@ -112,6 +112,7 @@ The criterion for evaluating the selection of the students participating in thes
 | --- | :---: |
 | Average grade of the first year | 40% |
 | Personal interview | 20% |
+| No prior participation in Erasmus+ | 10% |
 | Official B1 English language certificate | 5% |
 | Official B2 English language certificate | 5% |
 | Official C1 English language certificate | 10% |
